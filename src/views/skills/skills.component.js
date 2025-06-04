@@ -26,12 +26,6 @@ export class Skills extends LitElement {
         color: 'rgba(0, 0, 0, 1)',
       },
       {
-        name: 'Lit Elements',
-        rating: 7,
-        category: 'Primary',
-        color: 'rgb(234, 12, 162)',
-      },
-      {
         name: 'Angular',
         rating: 8,
         category: 'Primary',
@@ -44,6 +38,12 @@ export class Skills extends LitElement {
         color: 'rgb(63, 160, 99)',
       },
       {
+        name: 'Java(SpringBoot)',
+        rating: 7,
+        category: 'Primary',
+        color: 'rgb(63, 160, 99)',
+      },
+      {
         name: 'Python',
         rating: 6,
         category: 'Primary',
@@ -51,9 +51,21 @@ export class Skills extends LitElement {
       },
       {
         name: 'Azure',
-        rating: 5,
+        rating: 6,
         category: 'Primary',
         color: 'rgba(19, 12, 241, 1)',
+      },
+       {
+        name: 'Kubernetes & Docker',
+        rating: 7,
+        category: 'Primary',
+        color: 'rgb(234, 12, 162)',
+      },
+       {
+        name: 'DB ',
+        rating: 7,
+        category: 'Primary',
+        color: 'rgb(19, 234, 12)',
       },
       {
         name: 'Agile',

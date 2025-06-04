@@ -35,20 +35,12 @@ export class AboutMe extends LitElement {
   render() {
     return html`
       <article id="description">
-          <span>
-          I would like to introduce myself as <b>Full stack web developer</b>, with more
-        than <b>${
-          new Date().getFullYear() - new Date(2013, 12, 23).getFullYear()
-        }</b> years of experience in software development. I have immense
-        pleasure in working on complex tasks and designs for web and mobile
-        project. I love working with people who are erudites, love to share
-        knowledge and provides positive criticism.
-        <b>Programing paradigms</b>, <b>Design patterns</b>,
-        <b>anti-patterns</b>, <b>Computer Network</b>, <b>Quantum Computing</b> are my favorite
-        topics in computer science. Without much ado i would like you to check
-        my skills.
-        <span>
-      </article>
+  <span>
+    At my job, I thrive as a <b>Technical Architect</b>, channeling over <b>${ new Date().getFullYear() - new Date(2013, 12, 23).getFullYear() }</b> years of hands-on experience to engineer and deploy cutting-edge, full-stack web applications. My mission? To make Time to Market an effortless delight for our customers.<br><br>
+    With deep proficiency in <b>JavaScript (Angular)</b>, <b>Java (Spring Boot)</b>, and the <b>Azure</b> ecosystem, combined with a robust command of <b>Kubernetes</b>, I design scalable, high-performing systems that stand the test of time. By integrating tools like <b>Terraform</b> for infrastructure as code and <b>Okta</b> for seamless identity and access management, I ensure our solutions are both resilient and secure.<br><br>
+    Collaboration drives innovation in our dynamic team environment, allowing us to craft products that don’t just meet client expectations—they redefine them. Together, we’re reshaping what’s possible in the tech ecosystem.
+  </span>
+</article>
     `;
   }
 }
