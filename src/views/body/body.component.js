@@ -1,5 +1,6 @@
 import { LitElement, html, css } from 'lit';
 import '../about-me/about-me.js';
+import '../building-now/building-now.js';
 import '../skills/skills.js';
 import '../articles/articles.js';
 import '../pet-projects/pet-projects.js';
@@ -21,6 +22,7 @@ export class Body extends LitElement {
   render() {
     return html`
       <ec-about-me id="about-me"> </ec-about-me>
+      <ec-building-now id="building-now"></ec-building-now>
       <ec-skills id="skills"></ec-skills>
       <ec-articles id="articles"></ec-articles>
       <!-- <ec-pet-projects id="pet-projects"></ec-pet-projects> -->
