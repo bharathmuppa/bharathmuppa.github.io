@@ -1,84 +1,11 @@
 import { LitElement, html, css } from 'lit';
-import '../shared/skill/skill.js';
-import '../shared/skill-meter/skill-meter.js';
+import '../shared/skill-proof/skill-proof.js';
+import { SKILLS } from '../../data/skill-proofs.js';
 
 export class Skills extends LitElement {
   constructor() {
     super();
-    this.webSkills = [
-      {
-        name: 'HTML5',
-        rating: 7,
-        category: 'Primary',
-        color: 'rgba(208, 25, 106, 0.7)',
-      },
-      {
-        name: 'CSS',
-        rating: 7,
-        category: 'Primary',
-        color: 'rgba(19, 12, 241, 0.7)',
-      },
-      {
-        name: 'JavaScript',
-        rating: 8,
-        category: 'Primary',
-        color: 'rgba(0, 0, 0, 1)',
-      },
-      {
-        name: 'Angular',
-        rating: 8,
-        category: 'Primary',
-        color: 'rgba(0, 0, 0, 1)',
-      },
-      {
-        name: 'Node',
-        rating: 7,
-        category: 'Primary',
-        color: 'rgb(63, 160, 99)',
-      },
-      {
-        name: 'Spring Boot',
-        rating: 7,
-        category: 'Primary',
-        color: 'rgb(63, 160, 99)',
-      },
-      {
-        name: 'Python',
-        rating: 6,
-        category: 'Primary',
-        color: 'rgb(255, 165, 0)',
-      },
-      {
-        name: 'Azure',
-        rating: 6,
-        category: 'Primary',
-        color: 'rgba(19, 12, 241, 1)',
-      },
-      {
-        name: 'K8s & Docker',
-        rating: 7,
-        category: 'Primary',
-        color: 'rgb(234, 12, 162)',
-      },
-      {
-        name: 'DB ',
-        rating: 7,
-        category: 'Primary',
-        color: 'rgb(19, 234, 12)',
-      },
-      {
-        name: 'Agile',
-        rating: 7,
-        category: 'Primary',
-        color: 'rgba(69, 83, 255,0.7)',
-      },
-      {
-        name: 'paradigms',
-        rating: 6,
-        category: 'Primary',
-        color: 'rgba(255, 0, 0, 0.8)',
-      },
-    ];
+    this.webSkills = SKILLS;
   }
 
   static get styles() {
@@ -110,8 +37,7 @@ export class Skills extends LitElement {
         margin-top: 10vh;
         display: flex;
         flex-flow: row wrap;
-        pading: 16px;
-        justify-content: start;
+        justify-content: center;
       }
 
       @media only screen and (max-width: 800px) {
@@ -143,17 +69,10 @@ export class Skills extends LitElement {
   }
 
   getResposniceSkillsElemet(webSkill) {
-    if (window.innerWidth < 800) {
-      return html` <ec-skill-meter
-        .name=${webSkill.name}
-        .rating=${webSkill.rating}
-        .color=${webSkill.color}
-      ></ec-skill-meter>`;
-    }
-    return html` <ec-skill
-      .name=${webSkill.name}
-      .rating=${webSkill.rating}
-    ></ec-skill>`;
+    return html`<ec-skill-proof
+      .skill=${webSkill}
+      ?compact=${window.innerWidth < 800}
+    ></ec-skill-proof>`;
   }
 
   render() {
@@ -170,15 +89,6 @@ export class Skills extends LitElement {
             return this.getResposniceSkillsElemet(webSkill);
           })}
         </article>
-        <!-- <article class="web-skills--mobile">
-          ${this.webSkills.map(webSkill => {
-          return html` <ec-skill-meter
-            .name=${webSkill.name}
-            .rating=${webSkill.rating}
-            .color=${webSkill.color}
-          ></ec-skill-meter>`;
-        })}
-        </article> -->
       </div>
     `;
   }
