@@ -14,6 +14,26 @@
         "network": "LinkedIn",
         "username": "bharathmuppa",
         "url": "https://www.linkedin.com/in/bharathmuppa"
+      },
+      {
+        "network": "GitHub",
+        "username": "bharathmuppa",
+        "url": "https://github.com/bharathmuppa"
+      },
+      {
+        "network": "Hugging Face",
+        "username": "bharathmuppa",
+        "url": "https://huggingface.co/bharathmuppa"
+      },
+      {
+        "network": "Substack",
+        "username": "bharathmuppa",
+        "url": "https://bharathmuppa.substack.com/"
+      },
+      {
+        "network": "Credly",
+        "username": "bharathmuppa",
+        "url": "https://www.credly.com/users/bharathmuppa"
       }
     ],
     "summary": "Software Consultant at ASML with expertise in full-stack web applications using JavaScript (Angular), Java (Spring Boot), Azure, Kubernetes, Terraform, and Okta. Passionate about reducing Time to Market and ensuring secure, scalable systems."
@@ -137,25 +157,64 @@
   ],
   "certificates": [
     {
-      "name": "Certified Kubernetes Administrator (CKA)",
-      "issuer": "The Linux Foundation / CNCF"
-    },
-    {
-      "name": "Certified Kubernetes Application Developer (CKAD)",
-      "issuer": "The Linux Foundation / CNCF"
+      "name": "Kubernetes and Cloud Native Associate (KCNA)",
+      "date": "2026-12-10",
+      "issuer": "The Linux Foundation",
+      "url": "https://www.credly.com/users/bharathmuppa"
     },
     {
       "name": "Certified Kubernetes Security Specialist (CKS)",
-      "issuer": "The Linux Foundation / CNCF"
+      "date": "2026-11-18",
+      "issuer": "The Linux Foundation",
+      "url": "https://www.credly.com/users/bharathmuppa"
     },
     {
-      "name": "MongoDB Atlas (OF400)"
+      "name": "TOGAF® Enterprise Architecture Foundation",
+      "date": "2026-11-07",
+      "issuer": "The Open Group",
+      "url": "https://www.credly.com/users/bharathmuppa"
     },
     {
-      "name": "Production System Design (OF300)"
+      "name": "Certified Kubernetes Application Developer (CKAD)",
+      "date": "2026-09-16",
+      "issuer": "The Linux Foundation",
+      "url": "https://www.credly.com/users/bharathmuppa"
     },
     {
-      "name": "IBM Quantum Challenge"
+      "name": "Certified Kubernetes Administrator (CKA)",
+      "date": "2026-04-25",
+      "issuer": "The Linux Foundation",
+      "url": "https://www.credly.com/users/bharathmuppa"
+    },
+    {
+      "name": "MongoDB Diagnostics and Performance Tuning (OF200)",
+      "date": "2023-08-17",
+      "issuer": "MongoDB",
+      "url": "https://www.credly.com/users/bharathmuppa"
+    },
+    {
+      "name": "MongoDB Operations Fundamentals (OF100)",
+      "date": "2023-08-17",
+      "issuer": "MongoDB",
+      "url": "https://www.credly.com/users/bharathmuppa"
+    },
+    {
+      "name": "MongoDB Atlas (OF400)",
+      "date": "2023-08-16",
+      "issuer": "MongoDB",
+      "url": "https://www.credly.com/users/bharathmuppa"
+    },
+    {
+      "name": "Production System Design (OF300)",
+      "date": "2023-08-16",
+      "issuer": "MongoDB",
+      "url": "https://www.credly.com/users/bharathmuppa"
+    },
+    {
+      "name": "IBM Quantum Challenge",
+      "date": "2020-05-06",
+      "issuer": "IBM",
+      "url": "https://www.credly.com/users/bharathmuppa"
     }
   ],
   "awards": [

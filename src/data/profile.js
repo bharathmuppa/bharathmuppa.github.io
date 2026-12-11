@@ -51,6 +51,21 @@ export const SOCIAL_LINKS = [
     icon: 'twitter',
     href: 'https://twitter.com/myselfbharath',
   },
+  {
+    label: 'Models on Hugging Face',
+    icon: 'huggingface',
+    href: 'https://huggingface.co/bharathmuppa',
+  },
+  {
+    label: 'Writing on Substack',
+    icon: 'substack',
+    href: 'https://bharathmuppa.substack.com/',
+  },
+  {
+    label: 'Verified badges on Credly',
+    icon: 'credly',
+    href: 'https://www.credly.com/users/bharathmuppa',
+  },
   { label: 'Email', icon: 'email', href: 'mailto:bharathmuppa@gmail.com' },
 ];
 
