@@ -1,5 +1,8 @@
 import { LitElement, html } from 'lit';
 import * as d3 from 'd3';
+// Side-effect import: adds .transition() to selections. Without it the
+// production build drops it (d3 is marked side-effect free) and nothing animates.
+import 'd3-transition';
 import { skillStyle } from './skill.styles.js';
 
 export class Skill extends LitElement {
