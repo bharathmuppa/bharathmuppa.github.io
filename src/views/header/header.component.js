@@ -7,6 +7,24 @@ import { ICONS } from '../shared/icons/icons.js';
 import { PROFILE, RESUME_URL, CAREER_START_DATE } from '../../data/profile.js';
 import { headerStyles } from './header.styles.js';
 
+/** "a, b and c" with links where a project has an href. */
+function listProjects(projects) {
+  return projects.map((item, index) => {
+    const name = item.href
+      ? html`<a href=${item.href} target="_blank" rel="noopener"
+          >${item.name}</a
+        >`
+      : item.name;
+    const isLast = index === projects.length - 1;
+    const separator = isLast
+      ? ''
+      : index === projects.length - 2
+        ? ' and '
+        : ', ';
+    return html`${name}${separator}`;
+  });
+}
+
 /**
  * Page header on the original gradient: top bar (section links)
  * and the hero card with photo, name, role, summary and the primary action
@@ -34,6 +52,7 @@ export class Header extends LitElement {
             <div>
               <h1 id="name">${p.name}</h1>
               <p class="role">${p.role} at ${p.company}</p>
+              <p class="creator">Creator of ${listProjects(p.creatorOf)}</p>
               <p class="summary">${p.summary}</p>
               <p class="meta">
                 ${p.location} · Building for the web since

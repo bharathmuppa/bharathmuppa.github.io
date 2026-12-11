@@ -66,6 +66,21 @@ export const headerStyles = css`
     line-height: 28px;
     color: #fff;
   }
+  .creator {
+    margin: 4px 0 0;
+    font-size: 17px;
+    color: #fff;
+  }
+  .creator a {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .creator a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+  }
   .meta {
     margin: 8px 0 0;
     font-size: 15px;

@@ -31,6 +31,12 @@ export const PROFILE = {
   summary:
     'I design and build secure, scalable full-stack web applications with Angular, Spring Boot, Azure and Kubernetes, and help teams deliver sooner on a solid foundation. Currently building AI foundation and AI factory setups for organizations.',
   email: 'bharathmuppa@gmail.com',
+  /** Shown in the header only, not in the résumé. `href` is optional. */
+  creatorOf: [
+    { name: 'ng-nomads', href: 'https://github.com/ng-nomads' },
+    { name: 'Mahaakurma' },
+    { name: 'Mahaavaraaha', href: 'https://mahaavaraaha.com' },
+  ],
 };
 
 /** Social profiles. `icon` is a key of ICONS in shared/icons/icons.js. */
