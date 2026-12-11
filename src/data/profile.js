@@ -24,7 +24,7 @@ export function getYearsOfExperience(today = new Date()) {
 export const PROFILE = {
   name: 'Bharath Muppa',
   initials: 'BM',
-  role: 'Senior Software Consultant',
+  role: 'Senior Applications Engineer',
   company: 'ASML',
   location: 'Eindhoven, Netherlands',
   photo: '/assets/images/profile/headshot.jpg',

@@ -20,14 +20,6 @@ export class PetProjects extends LitElement {
           'https://github.com/bharathmuppa/HomeAutomation/blob/master/social-image.jpg?raw=true',
         link: 'https://bharathmuppa.github.io/HomeAutomation/',
       },
-      {
-        title: 'Web Hotels',
-        description:
-          'Working on project to democratize digitalization process of small and medium business',
-        social_image:
-          'https://kaicolabs.com/wp-content/uploads/2019/10/coming-soon-neon-sign-coming-soon-badge-in-vector-21133321.jpg',
-        link: '',
-      },
     ];
   }
 

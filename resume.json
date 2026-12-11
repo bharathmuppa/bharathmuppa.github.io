@@ -1,7 +1,7 @@
 {
   "basics": {
     "name": "Bharath Muppa",
-    "label": "Senior Software Consultant",
+    "label": "Senior Applications Engineer",
     "email": "bharathmuppa@gmail.com",
     "url": "https://bharathmuppa.dev",
     "location": {
@@ -36,12 +36,12 @@
         "url": "https://www.credly.com/users/bharathmuppa"
       }
     ],
-    "summary": "Software Consultant at ASML with expertise in full-stack web applications using JavaScript (Angular), Java (Spring Boot), Azure, Kubernetes, Terraform, and Okta. Passionate about reducing Time to Market and ensuring secure, scalable systems."
+    "summary": "Senior Applications Engineer at ASML with expertise in full-stack web applications using JavaScript (Angular), Java (Spring Boot), Azure, Kubernetes, Terraform, and Okta. Passionate about reducing Time to Market and ensuring secure, scalable systems."
   },
   "work": [
     {
       "name": "ASML",
-      "position": "Software Consultant",
+      "position": "Senior Applications Engineer",
       "location": "Eindhoven Area",
       "startDate": "2021-05-01",
       "highlights": [
