@@ -1,3 +1,3 @@
-import { Musings } from "./musings.component";
+import { Musings } from './musings.component';
 
-customElements.define('ec-musings',Musings);
+customElements.define('ec-musings', Musings);

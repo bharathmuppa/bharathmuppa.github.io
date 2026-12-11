@@ -1,17 +1,17 @@
-import { css } from 'lit-element';
+import { css } from 'lit';
 
 export const fullBgColor = css`rgba(177, 180, 220, 0.9)`;
 export const fillColor = css`rgba(69, 83, 255,0.7)`;
 export const levelCircles = css`#53f`;
-export const angularColor =css`rgba(255, 0, 0, 1)`;
-export const jsColor =css`rgba(0, 0, 0, 1)`;
-export const nodeColor =css`rgb(63, 160, 99)`;
-export const pythonColor =css`rgb(255, 165, 0)`;
-export const azureColor =css`rgba(19, 12, 241, 1)`;
-export const html5Color =css`rgba(208, 25, 106, 0.7)`;
-export const cssColor =css`rgba(19, 12, 241, 0.7)`;
-export const litElementColor =css`rgb(234, 12, 162)`;
-export const paradigmsColor =css`rgba(255, 0, 0, 0.8)`;
+export const angularColor = css`rgba(255, 0, 0, 1)`;
+export const jsColor = css`rgba(0, 0, 0, 1)`;
+export const nodeColor = css`rgb(63, 160, 99)`;
+export const pythonColor = css`rgb(255, 165, 0)`;
+export const azureColor = css`rgba(19, 12, 241, 1)`;
+export const html5Color = css`rgba(208, 25, 106, 0.7)`;
+export const cssColor = css`rgba(19, 12, 241, 0.7)`;
+export const litElementColor = css`rgb(234, 12, 162)`;
+export const paradigmsColor = css`rgba(255, 0, 0, 0.8)`;
 
 export const skillStyle = css`
   #rating {
@@ -118,6 +118,6 @@ export const skillStyle = css`
     fill: rgba(255, 0, 0, 1);
   }
   .paradigms-label {
-    fill:${paradigmsColor};
+    fill: ${paradigmsColor};
   }
 `;

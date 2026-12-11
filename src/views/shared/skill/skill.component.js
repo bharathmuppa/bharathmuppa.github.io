@@ -1,8 +1,6 @@
-import { LitElement, html } from 'lit-element';
+import { LitElement, html } from 'lit';
 import * as d3 from 'd3';
-import {skillStyle} from './skill.styles.js';
-
-
+import { skillStyle } from './skill.styles.js';
 
 export class Skill extends LitElement {
   static get properties() {
@@ -32,16 +30,16 @@ export class Skill extends LitElement {
 
   async connectedCallback() {
     super.connectedCallback();
-    const chart = await this.radialProgress('#rating',this.name);
-    chart.update(Math.random(),this.name);
+    const chart = await this.radialProgress('#rating', this.name);
+    chart.update(Math.random(), this.name);
     setTimeout(() => {
-      chart.update(this.rating,this.name);
+      chart.update(this.rating, this.name);
     }, 2000);
   }
 
-  async radialProgress(selector,name) {
+  async radialProgress(selector, name) {
     await this.updateComplete;
-    name = name.split(" ").join("-").toLowerCase();
+    name = name.split(' ').join('-').toLowerCase();
     const parent = d3.select(this.shadowRoot.querySelector(selector));
     const size = parent.node().getBoundingClientRect();
     const svg = parent
@@ -67,17 +65,17 @@ export class Skill extends LitElement {
 
     const mainArcPath = svg
       .append('path')
-      .attr('class', `progress-bar ${ name}-bar`)
+      .attr('class', `progress-bar ${name}-bar`)
       .attr('transform', `translate(${size.width / 2},${size.height / 2})`);
 
     svg
       .append('circle')
-      .attr('class', `progress-bar ${ name}-bar`)
+      .attr('class', `progress-bar ${name}-bar`)
       .attr(
         'transform',
         `translate(${size.width / 2},${
           size.height / 2 - outerRadius + thickness / 2
-        })`
+        })`,
       )
       .attr('width', thickness)
       .attr('height', thickness)
@@ -85,12 +83,12 @@ export class Skill extends LitElement {
 
     const end = svg
       .append('circle')
-      .attr('class', `progress-bar ${ name}-bar`)
+      .attr('class', `progress-bar ${name}-bar`)
       .attr(
         'transform',
         `translate(${size.width / 2},${
           size.height / 2 - outerRadius + thickness / 2
-        })`
+        })`,
       )
       .attr('width', thickness)
       .attr('height', thickness)
@@ -98,11 +96,11 @@ export class Skill extends LitElement {
 
     const percentLabel = svg
       .append('text')
-      .attr('class', `progress-label ${ name}-label`)
+      .attr('class', `progress-label ${name}-label`)
       .attr('transform', `translate(${size.width / 2},${size.height / 2})`)
       .text(name);
     return {
-      update (progressPercent, textToDisplay) {
+      update(progressPercent, textToDisplay) {
         const startValue = value;
         const startAngle = (Math.PI * startValue) / 50;
         const angleDiff = (Math.PI * (progressPercent * 10)) / 50 - startAngle;
@@ -112,8 +110,8 @@ export class Skill extends LitElement {
         mainArcPath
           .transition()
           .duration(transitionDuration)
-          .attrTween('d',  ()=> {
-            return (t) => {
+          .attrTween('d', () => {
+            return t => {
               mainArc.endAngle(startAngle + angleDiff * t);
               return mainArc();
             };
@@ -121,8 +119,8 @@ export class Skill extends LitElement {
         end
           .transition()
           .duration(transitionDuration)
-          .attrTween('transform',  ()=> {
-            return (t)=> {
+          .attrTween('transform', () => {
+            return t => {
               return (
                 `translate(${size.width / 2},${size.height / 2})` +
                 `rotate(${startAngleDeg + angleDiffDeg * t})` +
@@ -133,11 +131,9 @@ export class Skill extends LitElement {
         percentLabel
           .transition()
           .duration(transitionDuration)
-          .tween('bla',  ()=> {
-            return  ()=> {
-              percentLabel.text(
-                textToDisplay
-              );
+          .tween('bla', () => {
+            return () => {
+              percentLabel.text(textToDisplay);
             };
           });
         value = progressPercent * 10;

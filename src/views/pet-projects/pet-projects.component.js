@@ -1,4 +1,4 @@
-import { LitElement, html, css } from 'lit-element';
+import { LitElement, html, css } from 'lit';
 
 export class PetProjects extends LitElement {
   constructor() {
@@ -10,8 +10,7 @@ export class PetProjects extends LitElement {
           'Based on pytube, This youtube synchronizer helps you in synchronizing the playlist to your local computer drive.',
         social_image:
           'https://github.com/entangledcognition/youtube-playlist-syncronizer/blob/master/share.png?raw=true',
-        link:
-          'https://entangledcognition.github.io/youtube-playlist-syncronizer/',
+        link: 'https://entangledcognition.github.io/youtube-playlist-syncronizer/',
       },
       {
         title: 'Smart Home Template',
@@ -137,7 +136,7 @@ export class PetProjects extends LitElement {
                 <span class="card--description">${item.description}</span>
               </div>
             </div>
-          `
+          `,
         )}
       </div>
     `;

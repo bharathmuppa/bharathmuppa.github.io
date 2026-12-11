@@ -1,5 +1,4 @@
-/* eslint-disable class-methods-use-this */
-import { LitElement, html, css } from 'lit-element';
+import { LitElement, html, css } from 'lit';
 import '../shared/skill/skill.js';
 import '../shared/skill-meter/skill-meter.js';
 
@@ -38,7 +37,7 @@ export class Skills extends LitElement {
         color: 'rgb(63, 160, 99)',
       },
       {
-        name: 'Java(SpringBoot)',
+        name: 'Spring Boot',
         rating: 7,
         category: 'Primary',
         color: 'rgb(63, 160, 99)',
@@ -55,13 +54,13 @@ export class Skills extends LitElement {
         category: 'Primary',
         color: 'rgba(19, 12, 241, 1)',
       },
-       {
-        name: 'Kubernetes & Docker',
+      {
+        name: 'K8s & Docker',
         rating: 7,
         category: 'Primary',
         color: 'rgb(234, 12, 162)',
       },
-       {
+      {
         name: 'DB ',
         rating: 7,
         category: 'Primary',
@@ -162,7 +161,7 @@ export class Skills extends LitElement {
       <div class="skills">
         <h1>Skills</h1>
         <img
-          src="./src/assets/images/hanging/birds2.png"
+          src="/assets/images/hanging/birds2.png"
           class="slider-birds2"
           alt="slider image"
         />

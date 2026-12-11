@@ -1,17 +1,20 @@
-import { LitElement, html, css } from 'lit-element';
+import { LitElement, html, css } from 'lit';
 
 const color1 = css`#53f`;
 const color2 = css`#4553ff`;
 const color3 = css`#4f40ff`;
-const color4 = css`#25ddf5`;
 
+/**
+ * Header background: the slanted indigo-to-cyan gradient with angled shapes.
+ * Decorative only (aria-hidden). Fills its host; the header sizes the host.
+ * Usage: <ec-stripes></ec-stripes>
+ */
 export class Stripes extends LitElement {
-  constructor() {
-    super();
-  }
-
   static get styles() {
     return css`
+      :host {
+        display: block;
+      }
       #slanted-bg {
         width: 100%;
         height: 100%;
@@ -62,42 +65,9 @@ export class Stripes extends LitElement {
         right: 0;
         border: 10px solid white;
       }
-      span:nth-child(5) {
-        height: 180px;
-        border-radius: 12px;
-        transform: skew(4deg);
-        bottom: -48px;
-        right: 0;
-      }
-      .bgImg {
-        border: 10px solid white;
-        width: 130px;
-        background-position: left;
-        background-image: url('./src/assets/mine.png');
-        background-repeat: no-repeat;
-      }
-      @media only screen and (max-width: 400px) {
+      @media only screen and (max-width: 800px) {
         span:nth-child(4) {
-          top: 30vh;
-          transform: skew(-35deg);
-          right: -5vw;
-        }
-        .bgImg {
-          height: 133px !important;
-          right: px !important;
-          top: 13vh;
-        }
-      }
-      @media only screen and (min-width: 400px) and (max-width: 800px) {
-        span:nth-child(4) {
-          transform: skew(-35deg);
-          top: 15vh;
-          right: -5vw;
-        }
-        .bgImg {
-          bottom: auto;
-          z-index: 99;
-          top: 4vh;
+          display: none;
         }
       }
     `;
@@ -110,7 +80,6 @@ export class Stripes extends LitElement {
         <span></span>
         <span></span>
         <span></span>
-        <span class="bgImg"></span>
       </div>
     `;
   }

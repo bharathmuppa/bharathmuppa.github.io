@@ -1,17 +1,16 @@
-import { LitElement, html, css } from 'lit-element';
+import { LitElement, html } from 'lit';
 
 export class Flip extends LitElement {
-static get properties(){
+  static get properties() {
     return {
-        frontImage:{
-            type: String 
-        },
-        backContent:{
-            type: Object
-        }
-    }
-}
-
+      frontImage: {
+        type: String,
+      },
+      backContent: {
+        type: Object,
+      },
+    };
+  }
 
   render() {
     return html`

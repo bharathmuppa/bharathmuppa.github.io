@@ -1,4 +1,3 @@
+import { AboutMe } from './about-me.component.js';
 
-import {AboutMe} from './about-me.component.js';
-
-customElements.define("ec-about-me", AboutMe);
+customElements.define('ec-about-me', AboutMe);

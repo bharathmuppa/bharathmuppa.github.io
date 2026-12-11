@@ -1,4 +1,4 @@
-import { LitElement, html, css } from 'lit-element';
+import { LitElement, html, css } from 'lit';
 
 export class Hill extends LitElement {
   static get styles() {
@@ -7,7 +7,7 @@ export class Hill extends LitElement {
         width: 100%;
         min-height: 40vh;
         background-size: 400px;
-        background-image: url('./src/assets/images/hanging/hill.png');
+        background-image: url('/assets/images/hanging/hill.png');
         background-position: bottom right;
         background-repeat: no-repeat;
         display: flex;
@@ -18,7 +18,7 @@ export class Hill extends LitElement {
         text-transform: capitalize;
         font-size: xx-large;
         color: lightgray;
-        width:60%;
+        width: 60%;
         font-family: monospace;
         overflow: hidden;
         white-space: no-wrap;
@@ -38,7 +38,7 @@ export class Hill extends LitElement {
       }
       blockquote:after {
         content: '\.';
-        animation: blink-caret 5s  infinite;
+        animation: blink-caret 5s infinite;
       }
 
       /* The typing effect */
@@ -63,16 +63,16 @@ export class Hill extends LitElement {
           content: '\.\.\.';
         }
       }
-      @media only screen and (min-width:1300px) {
+      @media only screen and (min-width: 1300px) {
         .hill {
-            background-size: contain;
-          }
+          background-size: contain;
+        }
       }
       @media only screen and (max-width: 500px) {
-        .hill{
+        .hill {
           flex-flow: column;
           width: 100%;
-          min-height: 50vh;      
+          min-height: 50vh;
         }
         .hill h1 {
           font-size: 18px;

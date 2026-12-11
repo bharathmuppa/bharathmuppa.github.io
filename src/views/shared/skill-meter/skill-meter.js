@@ -1,3 +1,3 @@
-import { SkillMeter } from "./skill-meter.component.js";
+import { SkillMeter } from './skill-meter.component.js';
 
-customElements.define("ec-skill-meter",SkillMeter);
+customElements.define('ec-skill-meter', SkillMeter);

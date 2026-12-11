@@ -1,3 +1,3 @@
-import { Articles } from "./articles.component";
+import { Articles } from './articles.component';
 
-customElements.define('ec-articles',Articles);
+customElements.define('ec-articles', Articles);

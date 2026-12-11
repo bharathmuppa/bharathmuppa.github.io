@@ -1,63 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bharath Muppa · Senior Software Consultant</title>
+    <meta
+      name="description"
+      content="Bharath Muppa, Senior Software Consultant in Eindhoven. Full-stack web applications with Angular, Spring Boot, Azure and Kubernetes since 2013."
+    />
+    <meta name="theme-color" content="#5533ff" />
+    <meta property="og:title" content="Bharath Muppa · Senior Software Consultant" />
+    <meta property="og:url" content="https://bharath.fyi/" />
+    <meta
+      property="og:description"
+      content="Senior Software Consultant building secure, scalable full-stack web applications with Angular, Spring Boot, Azure and Kubernetes."
+    />
+    <meta property="og:image" content="https://bharath.fyi/assets/images/profile/headshot.jpg" />
+    <meta property="og:type" content="profile" />
 
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=contain" />
-  <meta name="description" content="Bharath Muppa's Portfolio page" />
-  <meta property="og:title" content="Bharath Muppa" />
-  <meta property="og:url" content="https://bharathmuppa.github.io/" />
-  <meta property="og:description"
-    content="I am full stack web developer, I love being in dynamic work environment where i can enhance my skills thus helps in companies growth." />
-  <meta property="og:image"
-    content="https://github.com/bharathmuppa/bharathmuppa.github.io/blob/development/src/assets/images/portfolio.PNG" />
-  <meta property="og:type" content="article" />
-  <script>
-    // eslint-disable-next-line no-console
-    console.log(
-      '%cWelcome to Profile page of Bharath Muppa',
-      'font-weight: bold; color:green;font-size: 24px'
-    );
+    <link rel="stylesheet" href="/styles.css" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        scroll-behavior: smooth;
+      }
+    </style>
 
-    console.log('%c ', `font-size:400px; background:url(https://raw.githubusercontent.com/bharathmuppa/bharathmuppa.github.io/development/src/assets/cwm.png) no-repeat;background-size: contain;`);
+    <script>
+      // A small hello for people who open the console.
+      console.log(
+        '%cHello from Bharath Muppa',
+        'font-weight: 600; font-size: 14px',
+      );
+      console.log(
+        '%c ',
+        'font-size: 120px; background: url(/assets/cwm.png) no-repeat; background-size: contain;',
+      );
+      console.log(
+        'SGkgSGFja2VyLCB3YW5uYSBjb25uZWN0IHdpdGggbWUsIGpvaW4gaHR0cHM6Ly93ZWIubGliZXJhLmNoYXQvZ2FtamEvIG9uIGVudGFuZ2xlZHF1YXJrcyBjaGFubmVsCg==',
+      );
+    </script>
+  </head>
 
-    console.log(
-      `%cSGkgSGFja2VyLCB3YW5uYSBjb25uZWN0IHdpdGggbWUsIGpvaW4gaHR0cHM6Ly93ZWIubGliZXJhLmNoYXQvZ2FtamEvIG9uIGVudGFuZ2xlZHF1YXJrcyBjaGFubmVsCg==`,
-      'color:red;font-size: 14px'
-    );
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <ec-header></ec-header>
+    <main id="main" tabindex="-1">
+      <ec-body></ec-body>
+    </main>
+    <ec-footer></ec-footer>
 
+    <script type="module" src="/src/views/header/header.js"></script>
+    <script type="module" src="/src/views/body/body.js"></script>
+    <script type="module" src="/src/views/footer/footer.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NLG6679V17"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
 
-  </script>
-  <link rel="stylesheet" href="styles.css" />
-  <!-- <base href="/" /> -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
-  <style>
-    html,
-    body {
-      margin: 0;
-      padding: 0;
-      scroll-behavior: smooth;
-    }
-  </style>
-  <title>Bharath Muppa</title>
-</head>
-
-<body>
-  <ec-header></ec-header>
-  <ec-body></ec-body>
-  <ec-footer></ec-footer>
-
-  <script type="module" src="./src/views/header/header.js"></script>
-  <script type="module" src="./src/views/body/body.js"></script>
-  <script type="module" src="./src/views/footer/footer.js"></script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NLG6679V17"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-
-    gtag('config', 'G-NLG6679V17');
-  </script>
-</body>
-
+      gtag('config', 'G-NLG6679V17');
+    </script>
+  </body>
 </html>

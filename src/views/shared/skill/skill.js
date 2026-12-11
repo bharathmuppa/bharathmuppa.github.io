@@ -1,3 +1,3 @@
-import { Skill } from "./skill.component.js";
+import { Skill } from './skill.component.js';
 
-customElements.define('ec-skill',Skill)
+customElements.define('ec-skill', Skill);

@@ -1,4 +1,4 @@
-import { LitElement, html, css } from 'lit-element';
+import { LitElement, html, css } from 'lit';
 import '../about-me/about-me.js';
 import '../skills/skills.js';
 import '../articles/articles.js';
@@ -15,15 +15,12 @@ export class Body extends LitElement {
   }
 
   static get styles() {
-    return css`
-      
-    `;
+    return css``;
   }
 
   render() {
     return html`
-      <ec-about-me id="about-me">
-      </ec-about-me>
+      <ec-about-me id="about-me"> </ec-about-me>
       <ec-skills id="skills"></ec-skills>
       <ec-articles id="articles"></ec-articles>
       <!-- <ec-pet-projects id="pet-projects"></ec-pet-projects> -->
@@ -34,9 +31,9 @@ export class Body extends LitElement {
 
   createRenderRoot() {
     /**
-     * Render template without shadow DOM. Note that shadow DOM features like 
+     * Render template without shadow DOM. Note that shadow DOM features like
      * encapsulated CSS and slots are unavailable.
      */
-      return this;
-    }
+    return this;
+  }
 }

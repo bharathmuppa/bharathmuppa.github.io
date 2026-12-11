@@ -1,6 +1,4 @@
-/* eslint-disable prefer-template */
-import { LitElement, html, css } from 'lit-element';
-import * as skillColors from '../skill/skill.styles.js';
+import { LitElement, html, css } from 'lit';
 
 export class SkillMeter extends LitElement {
   constructor() {
@@ -17,9 +15,9 @@ export class SkillMeter extends LitElement {
       rating: {
         type: Number,
       },
-      color:{
+      color: {
         type: String,
-      }, 
+      },
     };
   }
 
@@ -32,32 +30,34 @@ export class SkillMeter extends LitElement {
       }
       .meter-container__title {
         font-size: 18px;
-      
       }
       .meter-container__display {
-        width:0;
+        width: 0;
         height: 20px;
         border-radius: 0 0 15px;
-        border:1px solid grey;
-        position:absolute;
-        
+        border: 1px solid grey;
+        position: absolute;
+
         transition: all 2s;
         animation-name: example;
         animation-duration: 4s;
-    }
-    .meter-container__display-wrapper{
-        width:100%;
-        height: 20px;
-        box-shadow: 1px 1px 2px rgba(69, 83, 255,0.7);
-        border-radius: 0 0 15px;
-        position:relative;
-        background : white;
-    }
-    @keyframes example {
-        from {width: 0;}
-        to {width: 45%;}
       }
- 
+      .meter-container__display-wrapper {
+        width: 100%;
+        height: 20px;
+        box-shadow: 1px 1px 2px rgba(69, 83, 255, 0.7);
+        border-radius: 0 0 15px;
+        position: relative;
+        background: white;
+      }
+      @keyframes example {
+        from {
+          width: 0;
+        }
+        to {
+          width: 45%;
+        }
+      }
     `;
   }
 
@@ -72,8 +72,11 @@ export class SkillMeter extends LitElement {
         optimum="65"
         value="${this.rating * 10}"
       ></meter> -->
-      <div class="meter-container__display-wrapper" >
-      <div class="meter-container__display " style="width:${this.rating*10}%;background-color:${this.color}" ></div>
+      <div class="meter-container__display-wrapper">
+        <div
+          class="meter-container__display "
+          style="width:${this.rating * 10}%;background-color:${this.color}"
+        ></div>
       </div>
     </div>`;
   }

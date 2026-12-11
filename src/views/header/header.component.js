@@ -1,130 +1,54 @@
-/* eslint-disable class-methods-use-this */
-import { LitElement, html, css } from 'lit-element';
+import { LitElement, html } from 'lit';
 import '../shared/stripes/stripes.js';
 import '../shared/menu/menu.js';
+import '../shared/profile-photo/profile-photo.js';
+import '../shared/social-links/social-links.js';
+import { ICONS } from '../shared/icons/icons.js';
+import { PROFILE, RESUME_URL, CAREER_START_DATE } from '../../data/profile.js';
+import { headerStyles } from './header.styles.js';
 
+/**
+ * Page header on the original gradient: top bar (section links)
+ * and the hero card with photo, name, role, summary and the primary action
+ * (download the résumé).
+ * Usage: <ec-header></ec-header>
+ */
 export class Header extends LitElement {
-  static get properties() {
-    return {
-      title: { type: String },
-      subTitle: { type: String },
-      description: { type: String },
-      page: { type: String },
-    };
-  }
-
-  static get styles() {
-    return css`
-      #header {
-        position: relative;
-        width: 100%;
-        display: block;
-        height: 70vh;
-      }
-      .introduction {
-        position: absolute;
-        top: 0;
-        height: 500px;
-        color: #fff;
-        padding: 8px 16px;
-      }
-      .menu {
-        position: absolute;
-        top: 0;
-        right: 0;
-        width: 100%;
-        height: 100px;
-        color: #fff;
-        display: flex;
-        justify-content: flex-end;
-        padding: 8px 16px;
-      }
-
-      .introduction h1 {
-        font-size: 32px;
-      }
-      .introduction h3 {
-        font-size: 32px;
-      }
-      .life-style {
-        width: 400px;
-        height: auto;
-        position: absolute;
-        left: 40vw;
-        bottom: -15px;
-        border-radius: 8px;
-        box-shadow: 6px 6px rgba(116, 235, 251, 0.6);
-        z-index: 1;
-        color: #fff;
-        padding: 8px 16px;
-        background: #4553ff;
-      }
-      .life-style h3 .sub-title {
-        font-size: 18px;
-        line-height: 28px;
-        color: #fff;
-      }
-      .life-style h3 .description {
-        font-size: 16px;
-        font-style: italic;
-        line-height: 28px;
-        color: rgb(217, 252, 255);
-      }
-      .sticky {
-        position: fixed;
-        top: 0;
-        width: 100%;
-      }
-      .sticky + .content {
-        padding-top: 102px;
-      }
-      @media only screen and (max-width: 600px) {
-        .life-style{
-          width: 90vw;
-          left:5vw;
-          right:5vw;
-          box-sizing: border-box;
-        }
-      }
-    `;
-  }
-
-  constructor() {
-    super();
-    this.title = 'Bharath Muppa';
-    this.subTitle = 'I am a Full Stack Web Developer';
-    this.description =
-      'Who lives in world of computer science and engineering. I always feel electrified to be part of digital cognition.';
-  }
+  static styles = headerStyles;
 
   render() {
+    const p = PROFILE;
     return html`
-      <!-- Header -->
-
-      <header id="header">
+      <header>
         <ec-stripes></ec-stripes>
-        <ec-menu class="menu"></ec-menu>
-        <div class="introduction">
-          <h1>${this.title}</h1>
+        <div class="bar">
+          <ec-menu></ec-menu>
         </div>
-        <div class="life-style">
-          <h3>
-            <b class="sub-title"><blockquote>${this.subTitle}</blockquote></b>
-            <blockquote class="description">${this.description}</blockquote>
-          </h3>
-        </div>
+        <section class="hero" aria-labelledby="name">
+          <div class="card">
+            <ec-profile-photo
+              src=${p.photo}
+              alt=${p.name}
+              initials=${p.initials}
+            ></ec-profile-photo>
+            <div>
+              <h1 id="name">${p.name}</h1>
+              <p class="role">${p.role} at ${p.company}</p>
+              <p class="summary">${p.summary}</p>
+              <p class="meta">
+                ${p.location} · Building for the web since
+                ${CAREER_START_DATE.getFullYear()}
+              </p>
+              <div class="actions">
+                <a class="button" href=${RESUME_URL} download>
+                  ${ICONS.download} Download résumé
+                </a>
+                <ec-social-links></ec-social-links>
+              </div>
+            </div>
+          </div>
+        </section>
       </header>
     `;
-  }
-
-  scrollFunction() {
-    if (
-      document.body.scrollTop > 50 ||
-      document.documentElement.scrollTop > 50
-    ) {
-      document.getElementById('header').style.fontSize = '30px';
-    } else {
-      document.getElementById('header').style.fontSize = '90px';
-    }
   }
 }

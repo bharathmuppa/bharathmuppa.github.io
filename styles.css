@@ -1,33 +1,33 @@
 @font-face {
   font-family: Camphor;
   font-weight: 300;
-  src: url("../src/assets/fonts/300-light.woff2") format("woff2"), url("../src/assets/fonts/300-light.woff") format("woff");
+  src: url("/assets/fonts/300-light.woff2") format("woff2"), url("/assets/fonts/300-light.woff") format("woff");
 }
 
 @font-face {
   font-family: Camphor;
   font-weight: 300;
   font-style: italic;
-  src: url("../src/assets/fonts/300-light-italic.woff2") format("woff2")
+  src: url("/assets/fonts/300-light-italic.woff2") format("woff2")
 }
 
 @font-face {
   font-family: Camphor;
   font-weight: 400;
-  src: url("../src/assets/fonts/400-regular.woff2") format("woff2") ,url("../src/assets/fonts/400-regular.woff") format("woff") ;
+  src: url("/assets/fonts/400-regular.woff2") format("woff2") ,url("/assets/fonts/400-regular.woff") format("woff") ;
 }
 
 
 @font-face {
   font-family: Camphor;
   font-weight: 500;
-  src: url("../src/assets/fonts/500-light.woff2") format("woff2"),url("../src/assets/fonts/500-light.woff") format("woff")
+  src: url("/assets/fonts/500-medium.woff2") format("woff2"),url("/assets/fonts/500-medium.woff") format("woff")
 }
 
 @font-face {
   font-family: Camphor;
   font-weight: 600;
-  src: url("../src/assets/fonts/600-bold.woff2") format("woff2"),url("../src/assets/fonts/600-bold.woff") format("woff")
+  src: url("/assets/fonts/600-bold.woff2") format("woff2"),url("/assets/fonts/600-bold.woff") format("woff")
 }
 
 :root {
@@ -99,4 +99,37 @@ body::-webkit-scrollbar-thumb {
   width:1px;
   background-color: #25ddf5;
   outline: 1px solid red;
+}
+
+/* Header modernisation: skip link and the <main> landmark. No visual change to the sections. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -64px;
+  z-index: 10;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: #4553ff;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+main,
+ec-body {
+  display: block;
+}
+
+main:focus {
+  outline: none;
 }

@@ -1,5 +1,4 @@
-/* eslint-disable class-methods-use-this */
-import { LitElement, html, css } from 'lit-element';
+import { LitElement, html, css } from 'lit';
 
 export class Musings extends LitElement {
   constructor() {
@@ -7,59 +6,56 @@ export class Musings extends LitElement {
     this.favBooks = [
       {
         name: 'Secret',
-        socialLink: '../src/assets/images/inspirers/secret.jpg',
+        socialLink: '/assets/images/inspirers/secret.jpg',
         link: 'https://www.goodreads.com/book/show/52529.The_Secret',
       },
       {
         name: 'We have no idea',
-        socialLink: '../src/assets/images/inspirers/no-idea.jpg',
+        socialLink: '/assets/images/inspirers/no-idea.jpg',
         link: 'https://www.amazon.com/We-Have-No-Idea-Universe/dp/0735211515',
       },
       {
         name: 'Manu script found in Acra',
-        socialLink:
-          '../src/assets/images/inspirers/manuscript-found-in-acra.jpg',
-        link:
-          'https://www.goodreads.com/book/show/16054811-manuscript-found-in-accra',
+        socialLink: '/assets/images/inspirers/manuscript-found-in-acra.jpg',
+        link: 'https://www.goodreads.com/book/show/16054811-manuscript-found-in-accra',
       },
     ];
     this.inspiredBy = [
       {
         name: 'Leonardo da vinci',
-        socialLink: '../src/assets/images/inspirers/leonardo-da-vinci.jpg',
+        socialLink: '/assets/images/inspirers/leonardo-da-vinci.jpg',
         link: 'https://www.leonardoda-vinci.org/',
       },
       {
         name: 'Nikola Tesla',
-        socialLink: '../src/assets/images/inspirers/nikola-tesla.jpg',
+        socialLink: '/assets/images/inspirers/nikola-tesla.jpg',
         link: 'https://www.biography.com/inventor/nikola-tesla',
       },
       {
         name: 'Robert c Matin',
-        socialLink: '../src/assets/images/inspirers/uncle-bob.png',
+        socialLink: '/assets/images/inspirers/uncle-bob.png',
         link: 'https://twitter.com/unclebobmartin?lang=en',
       },
       {
         name: 'Elon Musk',
-        socialLink: '../src/assets/images/inspirers/elon-musk.jpg',
+        socialLink: '/assets/images/inspirers/elon-musk.jpg',
         link: 'https://twitter.com/elonmusk',
       },
     ];
     this.favSeries = [
       {
         name: '',
-        socialLink: '../src/assets/images/inspirers/big-bang-theory.jpg',
+        socialLink: '/assets/images/inspirers/big-bang-theory.jpg',
         link: 'https://www.netflix.com/nl-en/title/70143830',
       },
       {
         name: '',
-        socialLink: '../src/assets/images/inspirers/robot.jpg',
-        link:
-          'https://www.primevideo.com/detail/0ND5POOAYD6A4THTH7C1TD3TYE/ref=atv_dp_share_cu_r',
+        socialLink: '/assets/images/inspirers/robot.jpg',
+        link: 'https://www.primevideo.com/detail/0ND5POOAYD6A4THTH7C1TD3TYE/ref=atv_dp_share_cu_r',
       },
       {
         name: '',
-        socialLink: '../src/assets/images/inspirers/da-vinci.jpg',
+        socialLink: '/assets/images/inspirers/da-vinci.jpg',
         link: 'https://www.starz.com/us/en/series/17021/episodes?season=1',
       },
     ];
@@ -193,7 +189,7 @@ export class Musings extends LitElement {
               src="${book.socialLink}"
               class="fav-books__img"
               @click="${() => this.openLink(book.link)}"
-            />`
+            />`,
         )}
       </div>
       <div class="fav-persons">
@@ -203,7 +199,7 @@ export class Musings extends LitElement {
               src="${book.socialLink}"
               class="fav-persons__img"
               @click="${() => this.openLink(book.link)}"
-            />`
+            />`,
         )}
       </div>
       <div class="fav-series">
@@ -213,7 +209,7 @@ export class Musings extends LitElement {
               src="${book.socialLink}"
               class="fav-series__img"
               @click="${() => this.openLink(book.link)}"
-            />`
+            />`,
         )}
       </div>
     </div>`;

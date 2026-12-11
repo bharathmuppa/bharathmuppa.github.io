@@ -1,3 +1,3 @@
-import {Menu} from './menu.component.js'
+import { Menu } from './menu.component.js';
 
-customElements.define('ec-menu',Menu);
+customElements.define('ec-menu', Menu);

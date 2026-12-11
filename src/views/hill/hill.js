@@ -1,3 +1,3 @@
-import { Hill } from "./hill.component";
+import { Hill } from './hill.component';
 
-customElements.define("ec-hill",Hill);
+customElements.define('ec-hill', Hill);

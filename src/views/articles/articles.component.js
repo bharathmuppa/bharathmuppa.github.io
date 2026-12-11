@@ -1,4 +1,4 @@
-import { LitElement, html, css } from 'lit-element';
+import { LitElement, html, css } from 'lit';
 import '../pet-projects/pet-projects.js';
 
 export class Articles extends LitElement {
@@ -52,7 +52,7 @@ export class Articles extends LitElement {
         border-radius: 6px;
         margin: 1rem 0 0 2rem;
         background: #fff;
-        cursor:pointer;
+        cursor: pointer;
       }
       .card--img {
         width: 100%;
@@ -67,8 +67,8 @@ export class Articles extends LitElement {
       }
       .card--title {
         display: -webkit-box;
-       -webkit-line-clamp: 2;
-       -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
         overflow: hidden;
         text-overflow: ellipsis;
         font-size: 16px;
@@ -118,22 +118,21 @@ export class Articles extends LitElement {
         <ec-pet-projects class="projects-container"></ec-pet-projects>
         <div class="articles-conatiner">
           ${this.articles.map(
-      item => html`
-              <div class="card"   @click="${() => this.goToArticle(item.url)}">
+            item => html`
+              <div class="card" @click="${() => this.goToArticle(item.url)}">
                 <img .src=${item.social_image} class="card--img" />
                 <div class="card--content">
                   <span class="card--title">${item.title}</span>
                   <span class="card--description">${item.description}</span>
                 </div>
               </div>
-            `
-    )}
+            `,
+          )}
         </div>
       </div>
     `;
   }
 
-  // eslint-disable-next-line class-methods-use-this
   goToArticle(url) {
     window.open(url, '_blank');
   }
