@@ -3,7 +3,7 @@
     "name": "Bharath Muppa",
     "label": "Senior Applications Engineer",
     "email": "bharathmuppa@gmail.com",
-    "url": "https://bharathmuppa.dev",
+    "url": "https://bharath.fyi",
     "location": {
       "city": "Eindhoven",
       "region": "North Brabant",
@@ -42,11 +42,27 @@
     {
       "name": "ASML",
       "position": "Senior Applications Engineer",
-      "location": "Eindhoven Area",
-      "startDate": "2021-05-01",
+      "location": "Veldhoven, Netherlands",
+      "startDate": "2025-05-01",
       "highlights": [
-        "Designing scalable web applications",
-        "Using JavaScript (Angular), Java (Spring Boot), Azure, Kubernetes, Terraform, Okta"
+        "Set technical direction for engineering-IT applications used across ASML product development, and decide what to build, buy or reuse.",
+        "Designed a coding agent that turns issues into merge requests. It runs in an isolated container with usage limits, and a person approves both the plan and the result.",
+        "Set review standards for human and AI-generated code, and the automated checks that run before each commit.",
+        "Design service contracts and integration patterns for systems that many teams depend on.",
+        "Lead several parallel workstreams and keep dependent teams informed of changes and risks."
+      ]
+    },
+    {
+      "name": "ASML",
+      "position": "Software Consultant (Freelance)",
+      "location": "Eindhoven, Netherlands",
+      "startDate": "2021-05-01",
+      "endDate": "2025-05-01",
+      "highlights": [
+        "Built and supported full-stack applications with Angular, Java and Spring Boot on Azure and Kubernetes.",
+        "Secured applications with Spring Security and Okta single sign-on, and provisioned infrastructure with Terraform.",
+        "Applied concurrent programming to keep back-end services responsive under heavy parallel load.",
+        "Investigated production incidents and fixed their root causes."
       ]
     },
     {
