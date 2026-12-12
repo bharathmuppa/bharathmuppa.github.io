@@ -3,8 +3,8 @@
  * Change a link or a URL here, not in the components.
  */
 
-/** Résumé download. Move to https://cv.bharath.fyi later: change only this line. */
-export const RESUME_URL = '/assets/BharathMuppa_CV.pdf';
+/** The résumé that was released last in Resume Studio. */
+export const RESUME_URL = 'https://cv.bharath.fyi/latest/resume.pdf';
 
 /** First working day. Years of experience are calculated from this date. */
 export const CAREER_START_DATE = new Date(2013, 11, 24); // 24 Dec 2013 (month is 0-based)

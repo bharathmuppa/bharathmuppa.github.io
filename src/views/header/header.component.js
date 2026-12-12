@@ -59,8 +59,13 @@ export class Header extends LitElement {
                 ${CAREER_START_DATE.getFullYear()}
               </p>
               <div class="actions">
-                <a class="button" href=${RESUME_URL} download>
-                  ${ICONS.download} Download résumé
+                <a
+                  class="button"
+                  href=${RESUME_URL}
+                  target="_blank"
+                  rel="noopener"
+                >
+                  ${ICONS.download} Open résumé
                 </a>
                 <ec-social-links></ec-social-links>
               </div>
