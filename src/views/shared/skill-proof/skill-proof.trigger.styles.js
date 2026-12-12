@@ -1,8 +1,6 @@
 import { css } from 'lit';
 
 /* The circle (desktop) or meter row (phones) that opens the proof card. */
-const card = css`#4553ff`;
-const cyanShadow = css`rgba(116, 235, 251, 0.6)`;
 
 export const proofTriggerStyles = css`
   :host {
@@ -41,9 +39,6 @@ export const proofTriggerStyles = css`
     width: 32px;
     height: 32px;
     margin-top: 12px;
-    border-radius: 8px;
-    background: ${card};
-    color: #fff;
-    box-shadow: 2px 2px ${cyanShadow};
+    color: #5b6180;
   }
 `;

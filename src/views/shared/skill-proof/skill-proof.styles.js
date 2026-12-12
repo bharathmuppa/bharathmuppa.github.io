@@ -1,47 +1,51 @@
 import { css } from 'lit';
 
-/* Same identity as the hero and model cards: #4553ff, offset cyan shadow.
+/* A quiet white card: the circles and the hero carry the colour, not this.
    This file styles the pop-up card, its arrow, its groups and the sheet. */
-const card = css`#4553ff`;
-const cyan = css`rgb(116, 235, 251)`;
-const cyanShadow = css`rgba(116, 235, 251, 0.6)`;
+const ink = css`#1f2440`;
+const muted = css`#5b6180`;
+const line = css`#e4e6f2`;
+const link = css`#4433e0`;
 
 export const proofCardStyles = css`
   .card {
     position: fixed;
     inset: auto;
     box-sizing: border-box;
-    width: min(360px, calc(100vw - 24px));
+    width: min(336px, calc(100vw - 24px));
     margin: 0;
     padding: 0;
-    border: 0;
-    border-radius: 8px;
+    border: 1px solid ${line};
+    border-radius: 12px;
     overflow: visible;
     display: none;
     flex-direction: column;
-    background: ${card};
-    color: #fff;
+    background: #fff;
+    color: ${ink};
     font: inherit;
-    font-size: 15px;
-    line-height: 22px;
+    font-size: 14px;
+    line-height: 20px;
     text-align: left;
-    box-shadow: 8px 8px ${cyanShadow};
+    box-shadow: 0 12px 32px rgba(31, 36, 64, 0.14);
   }
   .card:popover-open {
     display: flex;
-    animation: pop-in 160ms ease-out;
+    animation: pop-in 180ms ease-out;
   }
   .card:focus-visible {
-    outline: 2px solid #fff;
+    outline: 2px solid ${link};
     outline-offset: 3px;
   }
   .card::before {
     content: '';
     position: absolute;
     left: clamp(16px, var(--arrow-x, 50%), calc(100% - 16px));
-    width: 14px;
-    height: 14px;
-    background: ${card};
+    width: 12px;
+    height: 12px;
+    border: 1px solid ${line};
+    border-right: 0;
+    border-bottom: 0;
+    background: #fff;
     transform: translateX(-50%) rotate(45deg);
   }
   .card.below::before {
@@ -49,13 +53,14 @@ export const proofCardStyles = css`
   }
   .card.above::before {
     bottom: -7px;
+    transform: translateX(-50%) rotate(225deg);
   }
   .body {
     overflow-y: auto;
     overscroll-behavior: contain;
-    scrollbar-color: rgba(255, 255, 255, 0.6) transparent;
+    scrollbar-color: ${line} transparent;
     min-height: 0;
-    padding: 20px 24px 24px;
+    padding: 16px 20px;
   }
   .head {
     display: flex;
@@ -66,26 +71,27 @@ export const proofCardStyles = css`
   }
   .title {
     margin: 0;
-    font-size: 22px;
-    line-height: 28px;
+    font-size: 16px;
+    line-height: 24px;
     font-weight: 600;
   }
   .rating {
     margin: 0;
     flex: none;
-    font-size: 14px;
+    font-size: 13px;
+    color: ${muted};
   }
   .rating strong {
-    font-size: 22px;
     font-weight: 600;
   }
   .summary {
-    margin: 8px 0 0;
+    margin: 2px 0 0;
+    color: ${muted};
   }
   .group {
-    margin-top: 20px;
-    padding-top: 16px;
-    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid ${line};
   }
   .group-heading {
     display: flex;
@@ -95,11 +101,10 @@ export const proofCardStyles = css`
     font-size: 13px;
     line-height: 20px;
     font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    color: ${muted};
   }
   .group-heading .icon {
-    color: ${cyan};
+    color: ${muted};
   }
   .group .summary {
     margin: 0;
@@ -112,46 +117,43 @@ export const proofCardStyles = css`
   .item,
   .footer {
     display: flex;
-    flex-direction: column;
-    justify-content: center;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
     box-sizing: border-box;
-    min-height: 40px;
     padding: 6px 8px;
     border-radius: 6px;
-    color: #fff;
+    color: ${ink};
     text-decoration: none;
   }
   .item:hover,
   .footer:hover {
-    background: rgba(255, 255, 255, 0.14);
+    background: #f5f6fc;
   }
-  .item:hover .item-title,
-  .footer:hover {
-    text-decoration: underline;
-    text-decoration-color: ${cyan};
-    text-underline-offset: 3px;
+  .item:hover .item-title {
+    color: ${link};
   }
   .item:focus-visible,
   .footer:focus-visible,
   .close:focus-visible {
-    outline: 2px solid #fff;
+    outline: 2px solid ${link};
     outline-offset: 0;
   }
   .item-title {
-    font-weight: 500;
     overflow-wrap: anywhere;
   }
   .item-meta {
+    flex: none;
     font-size: 13px;
-    line-height: 18px;
+    color: ${muted};
   }
   .footer {
-    flex-direction: row;
     align-items: center;
     justify-content: flex-start;
-    gap: 8px;
-    margin: 16px -8px 0;
-    font-weight: 600;
+    gap: 6px;
+    margin: 8px -8px -4px;
+    font-size: 13px;
+    color: ${link};
   }
   .close {
     all: unset;
@@ -171,10 +173,13 @@ export const proofCardStyles = css`
   }
 
   /* Phones and touch: a sheet near the bottom of the screen. */
+  .card.sheet .item {
+    padding-block: 12px;
+  }
   .card.sheet {
     left: 12px;
-    right: 20px;
-    bottom: 20px;
+    right: 12px;
+    bottom: 12px;
     top: auto;
     width: auto;
     max-height: 80vh;

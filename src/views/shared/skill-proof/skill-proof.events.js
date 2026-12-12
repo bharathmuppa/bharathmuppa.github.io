@@ -1,6 +1,6 @@
 /* Pointer, keyboard and outside-click handling for <ec-skill-proof>. */
 export const OPEN_EVENT = 'skill-proof-open';
-const OPEN_DELAY = 150;
+const OPEN_DELAY = 350;
 const CLOSE_DELAY = 200;
 
 /**
