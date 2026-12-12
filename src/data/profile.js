@@ -35,7 +35,7 @@ export const PROFILE = {
   creatorOf: [
     { name: 'ng-nomads', href: 'https://github.com/ng-nomads' },
     { name: 'Mahaakurma' },
-    { name: 'Mahaavaraaha', href: 'https://mahaavaraaha.com' },
+    { name: 'Takshila Framework', href: 'https://takshilaframework.com' },
   ],
 };
 
