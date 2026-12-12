@@ -40,8 +40,8 @@ export class AboutMe extends LitElement {
           At my job, I thrive as a <b>Technical Architect</b>, channeling over
           <b>${getYearsOfExperience()}</b>
           years of hands-on experience to engineer and deploy cutting-edge,
-          full-stack web applications. My mission? To make Time to Market an
-          effortless delight for our customers.<br /><br />
+          full-stack web applications. My mission? To make the journey from idea
+          to reality a streamlined process.<br /><br />
           With deep proficiency in <b>JavaScript (Angular)</b>,
           <b>Java (Spring Boot)</b>, and the <b>Azure</b> ecosystem, combined
           with a robust command of <b>Kubernetes</b>, I design scalable,
